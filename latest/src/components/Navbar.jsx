@@ -1,6 +1,6 @@
 import { Link } from "react-scroll";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
-import SelvamResume from "/assets/projects/Selvam M_Resume.pdf";
+import SelvamResume from "../assets/projects/Selvam M_Resume.pdf";
 
 export default function Navbar() {
   return (
@@ -26,7 +26,7 @@ export default function Navbar() {
           ))}
 
           <a
-            href="SelvamResume"
+            href={SelvamResume}
             download
             className="bg-white text-violet-900 px-4 py-2 rounded-xl text-sm font-medium hover:scale-105 transition"
           >

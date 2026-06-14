@@ -10,7 +10,7 @@ export const certificates = [
   },
   {
     id: 2,
-    title: "Aritificial Intelligence and Machine Learning ",
+    title: "Aritificial Intelligence and cd latestMachine Learning ",
     issuer: "APSCHE Internship",
     image: ai_ml,
   },

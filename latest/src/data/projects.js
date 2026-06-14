@@ -16,7 +16,7 @@ export const projects = [
     title: "Task Manager",
     description: "Task tracking app with CRUD operations",
     image: task,       
-    github: "https://github.com/selvam233/task-app",
+    github: "https://github.com/selvam233/Task-Manager-MERN",
     tech: ["React", "Tailwind", "Node"]
   },
 
@@ -25,7 +25,7 @@ export const projects = [
   title: "AI Resume Analyzer",
   description: "Analyzes resumes using AI, generates ATS scores, highlights strengths and weaknesses, and recommends improvements for better job opportunities.",
   image: interview_ai,
-  github: "https://github.com/selvam233/ai-resume-analyzer",
+  github: "https://github.com/selvam233/AI-Interview-Mern",
   tech:["MongoDB", "Express", "React", "Node.js", "Gemini API"]
 }
 ]
